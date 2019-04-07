@@ -1,0 +1,3 @@
+SIAF majorly stand to bridge institutional gaps and recommend solutions via advocacies and Push for legislation where necessary. SIAF hopes to have a platform where people can share their complaints across institutions, monitor our engagements, read/download our newsletters, register to be a member/donor (choose when and how to give) - (payment portal inclusive).
+
+The site also should be able to map all that we have done in the past and all that we hope to do so people can follow on the journey. It should be a platform that gives A voice to all. Where people can contribute their own quota. Users should also be able to review our services based on engagement. They can leave a remark on their experience of what we do as a testimony.
