@@ -37,4 +37,4 @@ This function allows the admin to record expenses made. The expenses can be atta
 ### Remarks
 Remarks on complaints can be added by the admin, to keep track on the progress of resolution of  any complaint. Remarks for public complaints can be viewed by all logged in users, while private remarks can be viewed by only the creator of the complaint.
 
-This documentations is still very young, but will become more comprehensive as the project progresses.
+**This documentations is still very young, but will become more comprehensive as the project progresses.**
